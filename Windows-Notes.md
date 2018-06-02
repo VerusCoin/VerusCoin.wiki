@@ -4,7 +4,9 @@ In extreme cases anti-virus products have deleted or moved the Agama.exe after y
 
 VerusCoin details and the VRSC wallet.dat are stored in 
 
-\Users\\\<username>\AppData\Roaming\Komodo\VRSC (swap your user name in for \<username\>). You should consider backing the wallet.dat file up carefully and securely.
+\Users\\\<username>\AppData\Roaming\Komodo\VRSC 
+
+Swap your user name in for \<username\>. You should consider backing the wallet.dat file up carefully and securely.
 
 
-CPUs older than 5 years may not have AES-NI instructions, so as mentioned in the announcement, please check https://www.cpuid.com/softwares/cpu-z.html before installing to be sure that you can mine Verus. We will release a version of the wallet that works on older PCs in the future, but it will only be for staking.
+CPUs older than 5 years may not have AES-NI instructions. Please check https://www.cpuid.com/softwares/cpu-z.html before installing to be sure that you can mine Verus. We will release a version of the wallet that works on older PCs in the future, but it will only be for staking.
