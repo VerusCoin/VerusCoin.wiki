@@ -1,5 +1,7 @@
 Before running Agama or komodod you need to have xcode and gcc 5 installed. You also need to set the OS to allow non-app store apps to run.
 
+For Mac OSX versions prior to High Sierra, you need to get a v0.3.4-beta or later version of the Agama-Mac*.dmg file to run the Verus enhanced Agama wallet.
+
 You can install xcode from the Apple App Store.
 
 You can install gcc 5 using brew. To install brew (if you haven't already), first start a terminal window. Then, run
