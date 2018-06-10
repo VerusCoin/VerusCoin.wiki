@@ -62,7 +62,7 @@ NodeJS with MongoDB back end, this web site provides access to the near real tim
 ## [Media Assets](https://github.com/VerusCoin/Media-Assets)
 A collection of graphic media VerusCoin images in assorted sizes and formats. They all look roughly like this:
 ![VerusCoin Graphic](https://github.com/VerusCoin/Media-Assets/blob/master/Logos/PNG/VRSC_64x64.png)
-Except they vary in size. They can be used directly from the github blob URL; the above image is simply referred to the URL https://github.com/VerusCoin/Media-Assets/blob/master/Logos/PNG/VRSC_64x64.png using simple markdown support.
+Except they vary in size. They can be used directly from the github blob URL; the above image is simply referred to the URL https://github.com/VerusCoin/Media-Assets/blob/master/Logos/PNG/VRSC_128x128.png using simple markdown support.
 
 ## [VerusCoin/electrumx](https://github.com/VerusCoin/electrumx)
 Reimplementation of the electrum-server.
