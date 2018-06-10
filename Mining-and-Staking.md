@@ -1,9 +1,10 @@
+# Helpful Information
+[The GUI Wallet Guide](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#getting-started) has useful instructions for using the wallet's features. If you successfully mine or stake you will need to [shield your Pow/PoS output](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#shielding-coinbase-transactions) once they unlock. [Transferring from the private z-address is also documented](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#sending-from-a-private-z-address)
+
 # Mining With the Verus enhanced Agama Wallet
 The [Verus enhanced Agama wallet can be downloaded from the veruscoin.io web site](https://veruscoin.io/). For Linux installs extract the contents of the .tar.gz (double click in the UI, or `tar -xzf` the file in bash) and find the Agama file, either double clicking on that from the UI, or run it from bash via `./Agama` from it's directory.
 
 For Windows, unzip the .zip file and run the Agama.exe program. On a Mac, download and then click on the .dmg file, and then on the Agama icon to launch Agama.
-
-[The GUI Wallet Guide](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#getting-started) has useful instructions for using the wallet's features. If you successfully mine or stake you will need to [shield your Pow/PoS output](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#shielding-coinbase-transactions) once they unlock. [Transferring from the private z-address is also documented](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#sending-from-a-private-z-address)
 
 ## Mining State
 Clicking on the Mining button in the wallet shows you the mining state. Allows you to easily mine using a simple GUI. Once you have loaded the and selected the VRSC coin, the wallet GUI will display how many threads are mining. If it shows 0 then you are only staking for PoS (if you have coins), not mining for PoW. 
