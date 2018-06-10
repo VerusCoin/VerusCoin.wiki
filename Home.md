@@ -15,13 +15,13 @@ The [VerusCoin Block Explorer](https://explorer.veruscoin.io/) lets you review a
 ## wiki topics
 We have an assortment of topics covered in this wiki
 
-[### GUI Wallet Guide](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide)
+### [GUI Wallet Guide](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide)
 Getting started, mining, staking, shielding, sending and resets - useful stuff for wallet users.
 
 ### Per OS Guides
 Rudimentary guides for [Linux](https://github.com/VerusCoin/VerusCoin/wiki/Linux-Notes), [Mac](https://github.com/VerusCoin/VerusCoin/wiki/Mac-Notes) and [Windows](https://github.com/VerusCoin/VerusCoin/wiki/Windows-Notes).
 
-[### Mining and Staking](https://github.com/VerusCoin/VerusCoin/wiki/Mining-and-Staking)
+### [Mining and Staking](https://github.com/VerusCoin/VerusCoin/wiki/Mining-and-Staking)
 Discussion of VerusCoin enhanced Agama wallet mining and command line interface or cli mining.
 
 ### Donations
