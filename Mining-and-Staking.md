@@ -7,7 +7,7 @@ For Windows, unzip the .zip file and run the Agama.exe program. On a Mac, downlo
 Clicking on the Mining button in the wallet shows you the mining state. Allows you to easily mine using a simple GUI. Once you have loaded the and selected the VRSC coin, the wallet GUI will display how many threads are mining. If it shows 0 then you are only staking for PoS (if you have coins), not mining for PoW. 
 
 ## Start Mining
-Hit the Mining button and you should see staking enabled, mining with 0 threads. Stop the staking, increase the threads to the number of cores (or threads if you have dual threaded cores), and start mining again. At that point your wallet will be trying to get blocks by both PoW and (if you have unlocked coins) for PoS.
+Hit the Mining button and you should see staking enabled, mining with 0 threads. Stop the staking, increase the threads to the number of cores (or threads if you have dual threaded cores), and start mining again. At that point your wallet will be trying to get blocks by both PoW and (if you have unlocked coins) by PoS.
 
 # Mining With the verus-cli
 If you [download the CLI option for your OS (Linux, Mac or Windows) from the VerusCoin,io web site](https://veruscoin.io/) you can mine using the command line tools and some simple wrappers to get the parameters straight.
