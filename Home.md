@@ -1,8 +1,15 @@
 Welcome to the VerusCoin wiki!
 
 # Wallets
-[VerusCoin's web site](veruscoin.io) has the latest wallets for Linux, Mac and Windows
+[VerusCoin's web site](veruscoin.io) has the latest multi-coin Verus enhanced Agama wallets for Linux, Mac and Windows. Version 0.3.4-beta was released June 10, 2018. We recommend it, the hashing algorithm has been sped up noticeably.
 The [GUI Wallet Guide](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide) explains how to install and use the wallet.
+
+# cli
+[VerusCoin's web site](veruscoin.io) also hosts the latest command line interface or cli tools for Linux, Mac and Windows. The cli uses the same Verus enhanced komodod daemon as the Verus enhanced Agama wallet but little else - no GUI, just two commands and a handful of scripts to make it easier to use them. 
+
+Version 0.3.4-beta was released June 10, 2018. We recommend it, the hashing algorithm has been sped up noticeably.
+The [Mining and Staking page](https://github.com/VerusCoin/VerusCoin/wiki/Mining-and-Staking) explains how to install and use the Verus cli.
+
 
 ## Community Forum
 [VerusCoin has a forum on Discord](https://discord.gg/VRKMP2S)
