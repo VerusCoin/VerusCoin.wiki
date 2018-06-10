@@ -15,8 +15,10 @@ If you [download the CLI option for your OS (Linux, Mac or Windows) from the Ver
 ## Load the Daemon
 Once you download and tar -czf the verus-cli package you can run `./verusd` to load the daemon.
 
+## Mining State
 You can check your current mining state by running `./verus getmininginfo`
 
+## Start Mining
 You can begin mining using a command: `./verus setgenerate true 4` replacing the 4 with your number of threads if you have dual threaded cores or cores otherwise.
 
 If you have unlocked coins you will stake.
