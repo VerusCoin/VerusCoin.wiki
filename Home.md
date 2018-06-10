@@ -28,8 +28,40 @@ Getting started, mining, staking, shielding, sending and resets - useful stuff f
 Rudimentary guides for [Linux](https://github.com/VerusCoin/VerusCoin/wiki/Linux-Notes), [Mac](https://github.com/VerusCoin/VerusCoin/wiki/Mac-Notes) and [Windows](https://github.com/VerusCoin/VerusCoin/wiki/Windows-Notes).
 
 ### [Mining and Staking](https://github.com/VerusCoin/VerusCoin/wiki/Mining-and-Staking)
-Discussion of VerusCoin enhanced Agama wallet mining and command line interface or cli mining.
+Discussion of VerusCoin enhanced Agama wallet mining and command line interface or cli mining. 
 
+# Agama Github Archives
+The VerusCoin community relies on several pieces of open source software to function. The open source code is maintained on [github under the VerusCoin organization](https://github.com/VerusCoin).
+
+## VerusCoin Organization
+The VerusCoin organization manages the open source software, pushes, commits and merges code changes, builds updates, and publishes build outputs and assemblies as the wallets and cli bindles hosted on the [VerusCoin web site](https://veruscoin.io/.). We are striving for a community support model so please feel free to pitch in and help the community on the discord forums.
+
+## [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin)
+[This archive - VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) - is used to build the Verus enhanced Komodod daemon and komodo-cli. It also generates the verus-cli-* flavors using the komodod and komodo-cli built form this archive.
+
+This module is written in C++ and contains the interesting and advanced cryptographic functions in the combined solution. Three different versions of the daemon are built for Linux, Mac and Windows.
+
+The enhanced daemon is is also a key component of downstream VerusCoin builds.
+
+## [VerusCoin/EasyDEX-GUI](https://github.com/VerusCoin/EasyDEX-GUI)
+The GUI multiple coin wallet code is created from this archive. It uses React and JS to provide a platform independent UI via [Electron framework](https://electronjs.org/).
+
+## [VerusCoin/Agama](https://github.com/VerusCoin/Agama)
+The top level wrapper for the Verus enhanced Agama wallet. The outputs of the VerusCoin/VerusCoin build (all three of them) and the EasyDEX-GUI build are used to create three wallet assemblies for Linux, Mac and Windows. Once the electron packaging has been performed, the result is either converted to a .tar.gz (Linux), a .dmg (Mac) or a .zip (Windows) for publishing.
+
+The wallet is written in JS but also includes assorted bash scripts and utilities.
+
+# VerusCoin Github Archives
+The VerusCoin also maintains several other github archives related to the VerusCoin community.
+
+## [VerusCoin Explorer](https://github.com/VerusCoin/explorer)
+NodeJS with MongoDB back end, this web site provides access to the near real time transaction log including nicely decoded and organized details on individual transactions.
+
+[The VerusCoin Explorer service is hosted on the veruscoin.io web site.](https://explorer.veruscoin.io/)
+
+## [Media Assets](https://github.com/VerusCoin/Media-Assets)
+A collection of graphic media VerusCoin images in assorted sizes and formats. They all look roughly like this:
+![VerusCoin Graphic](https://github.com/VerusCoin/Media-Assets/blob/master/Logos/PNG/VRSC_256x256.png)
 ### Donations
 VerusCoin Development Donation Address:
 RFimRuEuSGvpENQdRmyqrFGm8y9JmE6cTC
