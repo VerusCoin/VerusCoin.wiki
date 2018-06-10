@@ -3,6 +3,8 @@ The [Verus enhanced Agama wallet can be downloaded from the veruscoin.io web sit
 
 For Windows, unzip the .zip file and run the Agama.exe program. On a Mac, download and then click on the .dmg file, and then on the Agama icon to launch Agama.
 
+[The GUI Wallet Guide](https://github.com/VerusCoin/VerusCoin/wiki/GUI-Wallet-Guide#getting-started) has useful instructions for using the wallet's features. 
+
 ## Mining State
 Clicking on the Mining button in the wallet shows you the mining state. Allows you to easily mine using a simple GUI. Once you have loaded the and selected the VRSC coin, the wallet GUI will display how many threads are mining. If it shows 0 then you are only staking for PoS (if you have coins), not mining for PoW. 
 
