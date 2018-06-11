@@ -13,6 +13,7 @@ Version 0.3.4-beta was released June 10, 2018. We recommend it, the hashing algo
 ## Community Forum
 [VerusCoin has a forum on Discord](https://discord.gg/VRKMP2S)
 
+## Helpful Pointers
 Specific notes for [Linux](https://github.com/VerusCoin/VerusCoin/wiki/Linux-Notes), [Mac](https://github.com/VerusCoin/VerusCoin/wiki/Mac-Notes) and [Windows](https://github.com/VerusCoin/VerusCoin/wiki/Windows-Notes) are available.
 
 ## VerusCoin Explorer
