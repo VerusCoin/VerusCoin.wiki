@@ -35,7 +35,7 @@ Discussion of VerusCoin enhanced Agama wallet mining and command line interface 
 The VerusCoin community relies on several pieces of open source software to function. The open source code is maintained on [github under the VerusCoin organization](https://github.com/VerusCoin).
 
 ## VerusCoin Organization
-The VerusCoin organization manages the open source software, pushes, commits and merges code changes, builds updates, and publishes build outputs and assemblies as the wallets and cli bindles hosted on the [VerusCoin web site](https://veruscoin.io/.). We are striving for a community support model so please feel free to pitch in and help the community on the discord forums.
+The VerusCoin organization manages the open source software, pushes, commits and merges code changes, builds updates, and publishes build outputs and assemblies as the wallets and cli bundles hosted on the [VerusCoin web site](https://veruscoin.io/.). We are striving for a community support model so please feel free to pitch in and help the community on the discord forums.
 
 ## [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin)
 [This archive - VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) - is used to build the Verus enhanced Komodod daemon and komodo-cli. It also generates the verus-cli-* flavors using the komodod and komodo-cli built form this archive.
