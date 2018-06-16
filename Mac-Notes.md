@@ -2,7 +2,7 @@ Version 0.3.5-beta has dependencies built in so it is pretty simple to use. [Dow
 
 Clicking it will mount the Agama folder on your desktop. Find it and click on it, then click on the Agama icon within it. 
 
-If the Mac informs you the settings don't allow Agama to run (app of the internet, unknown developer), go to the Mac System Preferences/Security and Privacy and it shows Agama as blocked. Click on the button to enable Agama, then click on Agama again and it should start normally.
+If the Mac informs you the settings don't allow Agama to run (app off the internet, unknown developer), go to the Mac System Preferences/Security and Privacy and it shows Agama as blocked. Click on the button to enable Agama, then click on Agama again and it should start normally.
 
 VerusCoin details and the VRSC wallet.dat are stored in ~/Library/Application\ Support/Komodo/VRSC and you should consider backing the wallet.dat file up regularly, carefully and securely.
 
