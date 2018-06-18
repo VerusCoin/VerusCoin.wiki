@@ -1,4 +1,4 @@
-Version 0.3.6-beta has dependencies built in so it is pretty simple to use. [Download it from the VerusCoin web site](https://veruscoin.io/) and click on it in the Downloads folder with finder, it's ``Agama-mac-v0.3.5.dmg``.
+Version 0.3.6-beta has dependencies built in so it is pretty simple to use. [Download it from the VerusCoin web site](https://veruscoin.io/) and click on it in the Downloads folder with finder, it's ``Agama-mac-v0.3.6.dmg``.
 
 Clicking it will mount the Agama folder on your desktop. Find it and click on it, then click on the Agama icon within it. 
 
