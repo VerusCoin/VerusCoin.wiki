@@ -1,6 +1,7 @@
 Version 0.3.6-beta has dependencies built in so it is pretty simple to use. [Download it from the VerusCoin web site](https://veruscoin.io/) and click on it in the Downloads folder with finder, it's ``Agama-mac-v0.3.6.dmg``.
 
-Clicking it will mount the Agama folder on your desktop. Find it and click on it, then click on the Agama icon within it. 
+Clicking it will mount the Agama folder on your desktop. Find it and click on it, then click on the Agama icon within it. If nothing seems to happen try holding the control key down when you click on it to see if it gives you an option to open it anyway.
+If that does not work, try going to System Preferences > Security & Privacy. Under the General Tab if you see an Allow anyway? option click on it.
 
 If the Mac informs you the settings don't allow Agama to run (app off the internet, unknown developer), go to the Mac System Preferences/Security and Privacy and it shows Agama as blocked. Click on the button to enable Agama, then click on Agama again and it should start normally.
 
