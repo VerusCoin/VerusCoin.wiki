@@ -1,7 +1,7 @@
 For Ubuntu 18.x you need to install a couple of dependencies before starting the wallet or komodod. This requires root access: 
 ```
 sudo apt-get install libgconf-2-4
-sudo apt-get install libcurl3
+sudo apt-get install libcurl4
 ```
 
 With the above dependencies installed Agama will start and load the parameters needed to begin operation. Wait until the download finishes and exit back out of the Agama wallet. Once it completely exits start it up again. It should operate normally now.
