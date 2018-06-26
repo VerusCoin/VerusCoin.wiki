@@ -8,4 +8,4 @@ With the above dependencies installed Agama will start and load the parameters n
 
 VerusCoin details and the VRSC wallet.dat are stored in ~/.komodo/VRSC and you should consider backing the wallet.dat file up carefully and securely.
 
-CPUs older than 5 years may not have AES-NI instructions, so as mentioned in the announcement, please check https://www.cpuid.com/softwares/cpu-z.html before installing to be sure that you can mine Verus. We will release a version of the wallet that works on older PCs in the future, but it will only be for staking.
+Economy or mobile CPUs, or those older than 5 years may not have AES-NI and/or AVX2 instructions and are unable to economically mine Verus. To check supported CPU instructions from linux run the "lscpu" command. In the output at the bottom it lists the various instruction sets supported - you are looking for "aes" and "avx2". Verus supports processors lacking these instructions, but they are only practical for staking and using as a wallet.
